@@ -80,7 +80,7 @@ Then, go through these in order, recursively for each topic (as mentioned higher
 
 We also have some lab-resources:
 
-- [3.labs](./2.labs/) - Lab lecture sheets, report questions, and other content. Mostly useless since these are different for each section in this semester, but maybe you could do some hands-on practice.
+- [3.lab-practice-sheets](./3.lab-practice-sheets/) - Custom practice sheets made by us, based on the solved lab-reports.
 - [3.lab-notes](./3.lab-notes/) - Direct notes for each lab. Recommended to go through.
 
 Before you go through this, it is recommended that you setup [Wolfram Mathematica](https://www.wolfram.com/mathematica/). If you're currently a student who is studying MAT120 in BRACU, your lab-faculty should give you a license.
